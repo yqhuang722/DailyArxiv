@@ -1,5 +1,5 @@
 ---
-title: Latest 5 Papers per Keyword - December 14, 2026
+title: Latest 5 Papers per Keyword - December 21, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/yqhuang722/DailyArxiv) page for a better reading experience and more papers.**
@@ -7,11 +7,11 @@ labels: documentation
 ## Graph Foundation Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[A Systematic Evaluation of Fine-Tuning Strategies for Selected Graph Foundation Models in Molecular Property Prediction](https://arxiv.org/abs/2612.15846v1)** | 2026-12-09 | <details><summary>41 pa...</summary><p>41 pages, including appendix</p></details> |
-| **[A Survey of Cross-domain Graph Learning: Progress and Future Directions](https://arxiv.org/abs/2503.11086v3)** | 2026-12-07 | <details><summary>This ...</summary><p>This is the author-prepared version of the accepted paper (not the IEEE-published version). Citation information: DOI https://doi.org/10.1109/TKDE.2026.3759816 . For access to the final edited and published article, please follow the link provided: https://doi.org/10.1109/TKDE.2026.3759816</p></details> |
-| **[Towards Robust Adaptation of Graph Foundation Models under Label Noise](https://arxiv.org/abs/2611.39660v1)** | 2026-11-29 | <details><summary>Accep...</summary><p>Accepted to IEEE TKDE</p></details> |
-| **[Exascale Multi-Task Graph Foundation Models for Imbalanced, Multi-Fidelity Atomistic Data](https://arxiv.org/abs/2604.15380v2)** | 2026-11-25 | <details><summary>35 pa...</summary><p>35 pages; 7 figures; 17 tables</p></details> |
-| **[Scalable Heterogeneous Graph Foundation Models for Data-Driven Optimal Power Flow in Smart Grids](https://arxiv.org/abs/2605.23194v3)** | 2026-11-25 | <details><summary>14 pa...</summary><p>14 pages, 10 tables, 8 figures</p></details> |
+| **[MAGIC: Topology-Aware Analytic Graph Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2610.04963v2)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted by ICLR 2027</p></details> |
+| **[GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck](https://arxiv.org/abs/2612.28435v1)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027. 21 pages, 5 figures</p></details> |
+| **[Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models](https://arxiv.org/abs/2612.22051v2)** | 2026-12-16 | <details><summary>27 pa...</summary><p>27 pages, 3 figures, 21 tables</p></details> |
+| **[NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](https://arxiv.org/abs/2612.25112v1)** | 2026-12-15 |  |
+| **[Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models](https://arxiv.org/abs/2612.19690v1)** | 2026-12-12 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
 
 ## Graph Large Language Model
 | **Title** | **Date** | **Comment** |
@@ -34,7 +34,7 @@ labels: documentation
 ## Graph Neural Networks and Large Language Models
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[Tensor Networks Meet Neural Networks: A Survey and Future Perspectives](https://arxiv.org/abs/2302.09019v4)** | 2026-11-25 |  |
+| **[Tensor Networks Meet Neural Networks: A Survey and Future Perspectives](https://arxiv.org/abs/2302.09019v5)** | 2026-12-14 |  |
 | **[TemporalGraphLLM: Temporal Graph Neural Networks with Large Language Models for Dynamic Text-Attributed Graphs](https://arxiv.org/abs/2609.31881v1)** | 2026-09-25 |  |
 | **[Learning to Triage Vulnerability Reports from Program Analysis: An Empirical Study in Node.js](https://arxiv.org/abs/2510.20739v2)** | 2026-08-10 | <details><summary>Accep...</summary><p>Accepted at the 41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026). The version of record is available at https://doi.org/10.1145/3832783.3837503</p></details> |
 | **[Surprisingly Simple and Effective Multi-Domain Graph Foundation Model through Graph-to-Table Alignment](https://arxiv.org/abs/2607.11374v1)** | 2026-07-13 |  |
@@ -78,11 +78,11 @@ labels: documentation
 ## Text-Attributed Graph
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Text-Free Multi-domain Graph Pre-training: Toward Graph Foundation Models](https://arxiv.org/abs/2405.13934v5)** | 2026-12-12 | Accepted by TKDD |
 | **[TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs](https://arxiv.org/abs/2612.16821v1)** | 2026-12-10 |  |
 | **[LLM-GNN Co-Teaching for Few-Shot Graph Learning](https://arxiv.org/abs/2606.11583v2)** | 2026-12-07 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026. Camera-ready version with updated title and additional experiments. Code: https://github.com/realjeremybot/LLM-GNN-Coteaching</p></details> |
 | **[Generative Learning on Dynamic Text-Attributed Graphs](https://arxiv.org/abs/2611.06458v1)** | 2026-11-04 | <details><summary>10 pa...</summary><p>10 pages, 7 figures, 7 tables</p></details> |
 | **[Bridging Semantics and Structure: A Theoretically Grounded Framework for Link Prediction on TAGs](https://arxiv.org/abs/2610.40192v1)** | 2026-10-29 | <details><summary>33 pa...</summary><p>33 pages. Accepted for publication in ACM Transactions on Knowledge Discovery from Data (TKDD)</p></details> |
-| **[TACO-Graph: Automated Construction of Text-Atributed Graphs](https://arxiv.org/abs/2610.36650v1)** | 2026-10-27 |  |
 
 ## Graph Self-Improvement
 | **Title** | **Date** | **Comment** |
