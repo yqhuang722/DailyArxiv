@@ -1,5 +1,5 @@
 ---
-title: Latest 5 Papers per Keyword - December 21, 2026
+title: Latest 5 Papers per Keyword - December 24, 2026
 labels: documentation
 ---
 **Please check the [Github](https://github.com/yqhuang722/DailyArxiv) page for a better reading experience and more papers.**
@@ -7,28 +7,28 @@ labels: documentation
 ## Graph Foundation Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Discretize First, Propagate Later: Revisiting Text-Free Multi-Domain Graph Foundation Models](https://arxiv.org/abs/2612.34730v1)** | 2026-12-21 | <details><summary>12 pa...</summary><p>12 pages, Accepted by KDD 2027</p></details> |
+| **[GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck](https://arxiv.org/abs/2612.28435v2)** | 2026-12-21 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027. 21 pages, 5 figures. Updated the main text and figures to match the camera-ready version. Corrected one author's affiliation</p></details> |
 | **[MAGIC: Topology-Aware Analytic Graph Few-Shot Class-Incremental Learning](https://arxiv.org/abs/2610.04963v2)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted by ICLR 2027</p></details> |
-| **[GFM-UIB: Unlearning for Graph Foundation Models via Information Bottleneck](https://arxiv.org/abs/2612.28435v1)** | 2026-12-17 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027. 21 pages, 5 figures</p></details> |
 | **[Encode to Decode: Scalable Knowledge Graph Foundation Models from Embedding Models](https://arxiv.org/abs/2612.22051v2)** | 2026-12-16 | <details><summary>27 pa...</summary><p>27 pages, 3 figures, 21 tables</p></details> |
 | **[NeoGFM: A Prior-Fitted Graph Foundation Model for Node and Link Tasks](https://arxiv.org/abs/2612.25112v1)** | 2026-12-15 |  |
-| **[Beyond Graph Vocabulary: Embedded Token Flow for Graph Foundation Models](https://arxiv.org/abs/2612.19690v1)** | 2026-12-12 | <details><summary>Accep...</summary><p>Accepted by AAAI 2027</p></details> |
 
 ## Graph Large Language Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
-| **[Extracting Next Generation Access Control Policies from Natural Language Using LLMs: An Intermediate-Representation Approach with Back-Translation Verification](https://arxiv.org/abs/2611.26941v1)** | 2026-11-20 | <details><summary>28 pa...</summary><p>28 pages, 2 figures, 6 tables</p></details> |
+| **[A Model-Driven Approach to Extracting NGAC Access Control Policies from Natural Language with LLMs](https://arxiv.org/abs/2611.26941v2)** | 2026-12-22 | <details><summary>31 pa...</summary><p>31 pages, 2 figures. Submitted to Software and Systems Modeling. Code, data, outputs and ratings: https://doi.org/10.5281/zenodo.25292315</p></details> |
+| **[Uni-GraphLLM: Unified Graph Large Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning](https://arxiv.org/abs/2605.12197v2)** | 2026-12-18 |  |
 | **[S-GAP: Stealthy Graph Attack Primitives for Graph Large Language Models](https://arxiv.org/abs/2610.23465v1)** | 2026-10-16 | <details><summary>8 pag...</summary><p>8 pages, 4 figures, 3 tables</p></details> |
 | **[Comparison of Common Crawl News & GDELT](https://arxiv.org/abs/2610.00587v1)** | 2026-09-30 |  |
 | **[Hybrid Fact-Checking that Integrates Knowledge Graphs, Large Language Models, and Search-Based Retrieval Agents Improves Interpretable Claim Verification](https://arxiv.org/abs/2511.03217v2)** | 2026-06-26 | <details><summary>Paper...</summary><p>Paper has been accepted at 9th wiNLP workshop at EMNLP</p></details> |
-| **[OOD-GraphLLM: Graph Large Language Model for Out-of-Distribution Generalized Drug Synergy Prediction](https://arxiv.org/abs/2605.30247v1)** | 2026-05-28 | <details><summary>12 pa...</summary><p>12 pages, 9 figures, ACM KDD 2026</p></details> |
 
 ## Graph Language Model
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Uni-GraphLLM: Unified Graph Large Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning](https://arxiv.org/abs/2605.12197v2)** | 2026-12-18 |  |
 | **[GLaMoR: Consistency Checking of OWL Ontologies using Graph Language Models](https://arxiv.org/abs/2504.19023v2)** | 2026-09-11 | <details><summary>Accep...</summary><p>Accepted at WI-IAT 2026</p></details> |
 | **[Are Large Language Models Suitable for Graph Computation? Progress and Prospects](https://arxiv.org/abs/2606.06865v1)** | 2026-06-05 |  |
 | **[When Graph Tokens Sink: A Mechanistic Analysis of Graph Language Models](https://arxiv.org/abs/2606.03712v1)** | 2026-06-02 |  |
-| **[A Unified Graph Language Model for Multi-Domain Multi-Task Graph Alignment Instruction Tuning](https://arxiv.org/abs/2605.12197v1)** | 2026-05-12 |  |
 | **[When Graph Language Models Go Beyond Memorization](https://arxiv.org/abs/2605.06239v1)** | 2026-05-07 | Under review |
 
 ## Graph Neural Networks and Large Language Models
@@ -78,11 +78,11 @@ labels: documentation
 ## Text-Attributed Graph
 | **Title** | **Date** | **Comment** |
 | --- | --- | --- |
+| **[Improving LLM Reasoning with Homophily-aware Structural and Semantic Text-Attributed Graph Compression](https://arxiv.org/abs/2601.08187v4)** | 2026-12-22 | <details><summary>The a...</summary><p>The article has been accepted by Frontiers of Computer Science (FCS), with the DOI: {10.1007/s11704-026-61345-8}</p></details> |
 | **[Text-Free Multi-domain Graph Pre-training: Toward Graph Foundation Models](https://arxiv.org/abs/2405.13934v5)** | 2026-12-12 | Accepted by TKDD |
 | **[TGSA: Topology-Guided Semantic Adaptation for Zero-Shot Node Classification on Text-Attributed Graphs with LLMs](https://arxiv.org/abs/2612.16821v1)** | 2026-12-10 |  |
 | **[LLM-GNN Co-Teaching for Few-Shot Graph Learning](https://arxiv.org/abs/2606.11583v2)** | 2026-12-07 | <details><summary>Accep...</summary><p>Accepted at NeurIPS 2026. Camera-ready version with updated title and additional experiments. Code: https://github.com/realjeremybot/LLM-GNN-Coteaching</p></details> |
 | **[Generative Learning on Dynamic Text-Attributed Graphs](https://arxiv.org/abs/2611.06458v1)** | 2026-11-04 | <details><summary>10 pa...</summary><p>10 pages, 7 figures, 7 tables</p></details> |
-| **[Bridging Semantics and Structure: A Theoretically Grounded Framework for Link Prediction on TAGs](https://arxiv.org/abs/2610.40192v1)** | 2026-10-29 | <details><summary>33 pa...</summary><p>33 pages. Accepted for publication in ACM Transactions on Knowledge Discovery from Data (TKDD)</p></details> |
 
 ## Graph Self-Improvement
 | **Title** | **Date** | **Comment** |
